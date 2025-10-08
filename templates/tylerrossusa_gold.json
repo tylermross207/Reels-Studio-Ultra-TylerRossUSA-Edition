@@ -1,0 +1,40 @@
+{
+  "name": "TylerRossUSA Gold",
+  "bg_color": "#000000",
+  "text_color": "#d4af37",
+  "accent_color": "#d4af37",
+  "headline": {
+    "font": "Poppins-Bold.ttf",
+    "fontsize": 72,
+    "position": ["center", 200],
+    "padding": 20,
+    "box_color": "#000000",
+    "animate_in": true
+  },
+  "lower_third": {
+    "font": "Lato-Regular.ttf",
+    "fontsize": 48,
+    "position": ["center", 3300],
+    "padding": 18,
+    "box_color": "#000000",
+    "animate_in": true
+  },
+  "captions": {
+    "font": "Lato-Regular.ttf",
+    "fontsize": 48,
+    "position": ["center", 1650],
+    "padding": 16,
+    "box_color": "#000000"
+  },
+  "progress_bar": {
+    "height": 12,
+    "inset": 24,
+    "corner_radius": 6
+  },
+  "watermark": {
+    "opacity": 0.9,
+    "size": 220,
+    "position": "bottom-right"
+  },
+  "outro": "Built with TylerRossUSA — Innovating AI and Media Excellence"
+}

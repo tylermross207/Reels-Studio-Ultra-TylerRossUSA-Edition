@@ -1,0 +1,7 @@
+{
+  "script": "Welcome to TylerRossUSA — where innovation meets craftsmanship. From homes to high-tech, we build the future. Licensed. Insured. Local. Tap “Book Now” for a free estimate.",
+  "voice": "Offline (pyttsx3)",
+  "grade": "Gold",
+  "music": null,
+  "template": "tylerrossusa_gold.json"
+}
